@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "759947008319",
+    "project_id": "fuel-flow-x",
+    "storage_bucket": "fuel-flow-x.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:759947008319:android:fe357012258b7774c71b8a",
+        "android_client_info": {
+          "package_name": "com.kibe.fuelflow"
+
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4M9E9iS46d8ljC2jLkHLsyuLZEjSJP10"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
